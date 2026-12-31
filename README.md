@@ -21,7 +21,7 @@
   </p>
 </div>
 
-> **Note:** Treat this README as aspirational until the work in [`maintainer/phases/`](maintainer/phases/) is complete — descriptions here may be ahead of what is shipped and verified.
+> **Status:** Core features are shipped and live-validated on Burp 2026.x (HTTP, proxy, Repeater list/read/write/select/rename/Send with target gate, Intruder, config, Collaborator on Pro, etc.). A few Repeater UI behaviors are still in progress — toolbar Target auto-fill, request editors with the left inspector rail, and tab groups. See [`maintainer/phases/focus.md`](maintainer/phases/focus.md) and [`maintainer/phases/in-progress.md`](maintainer/phases/in-progress.md) for the live board. Descriptions here reflect what is shipped unless noted otherwise.
 
 ---
 
